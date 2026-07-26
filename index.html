@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti ❤️</title>
+    <!-- Fuentes elegantes de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Personalizado -->
+    <div class="custom-cursor"></div>
+
+    <!-- Pantalla de Carga -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Pantalla de Bienvenida -->
+    <section id="welcome-screen">
+        <div class="welcome-content">
+            <h1>Tengo algo para ti ❤️</h1>
+            <p>Lo hice con mucho cariño.</p>
+            <button id="open-btn">Abrir</button>
+        </div>
+    </section>
+
+    <!-- Contenido Principal (Oculto al inicio) -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Contenedor para corazones y pétalos flotantes -->
+        <div id="floating-elements"></div>
+
+       <!-- Botón de Música -->
+        <div class="music-controller">
+            <button id="music-btn">🎵 Nuestra canción</button>
+            <!-- Archivo de música configurado -->
+            <audio id="bg-music" src="musica1.mp3" loop></audio>
+        </div>
+       <!-- Sección: Nuestra Historia (Línea del tiempo) -->
+<section class="timeline-section reveal">
+    <h2 class="section-title">Nuestra historia</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="content">
+                <h3>El día que nos conocimos</h3>
+                <p>El momento en el que todo comenzó solo por unas notas jajaj.</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="content">
+                <h3>Nuestra primera salida</h3>
+                <p>Los nervios, las risas y la conexión que sentimos fue increible.</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="content">
+                <h3>Mi recuerdo favorito</h3>
+                <p>Te diria que tengo algun recuerdo favorito pero la verdad todos los momentos que paso a tu lado se han convertido en mis dias mas felices de la vida.</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="content">
+                <h3>El presente</h3>
+                <p>Estamos escribiendo un futuro increíble juntos en el que espero que duremos al menos 100 años más con muchos hijos amor.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+      <!-- Sección: Nuestros Recuerdos (Galería) -->
+<section class="gallery-section reveal">
+    <h2 class="section-title">Nuestros recuerdos</h2>
+    <div class="carousel-container">
+        
+        <!-- FOTO 1 (Activa por defecto al cargar) -->
+        <div class="carousel-slide active">
+            <img src="img1.jpeg" alt="Recuerdo 1">
+            <p class="caption">Gracias por convertir momentos simples en recuerdos inolvidables</p>
+        </div>
+
+        <!-- FOTO 2 -->
+        <div class="carousel-slide">
+            <img src="img2.jpeg" alt="Recuerdo 2">
+            <p class="caption">Lo mejor de ir a la escuela era verte.</p>
+        </div>
+
+        <!-- FOTO 3 -->
+        <div class="carousel-slide">
+            <img src="img3.jpeg" alt="Recuerdo 3">
+            <p class="caption">Tus besos se volvieron mi adicción.</p>
+        </div>
+
+        <!-- FOTO 4 -->
+        <div class="carousel-slide">
+            <img src="img4.jpeg" alt="Recuerdo 4">
+            <p class="caption">Contigo entendí que los mejores días siempre tienen tu compañía.</p>
+        </div>
+
+        <!-- FOTO 5 -->
+        <div class="carousel-slide">
+            <img src="img5.jpeg" alt="Recuerdo 5">
+            <p class="caption">Cada día contigo ha sido un capítulo que siempre voy a atesorar.</p>
+        </div>
+
+        <!-- FOTO 6 -->
+        <div class="carousel-slide">
+            <img src="img6.jpeg" alt="Recuerdo 6">
+            <p class="caption">Nunca dejaré de agradecer la suerte de haberte conocido..</p>
+        </div>
+
+        <!-- FOTO 7 -->
+        <div class="carousel-slide">
+            <img src="img7.jpeg" alt="Recuerdo 7">
+            <p class="caption">Mi deseo favorito sigue siendo construir más recuerdos contigo.</p>
+        </div>
+
+        <!-- FOTO 8 -->
+        <div class="carousel-slide">
+            <img src="img8.jpeg" alt="Recuerdo 8">
+            <p class="caption">Si pudiera pedir un regalo, pediría más tiempo a tu lado.</p>
+        </div>
+
+        <!-- Botones de navegación del carrusel -->
+        <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+</section>
+       <!-- Sección: Una carta para ti -->
+<section class="letter-section reveal">
+    <h2 class="section-title">Una pequeña carta para ti</h2>
+    <div class="letter-container">
+        <!-- El texto completo con saltos de línea para el efecto de máquina de escribir -->
+        <p id="typewriter-text" data-text="Feliz cumpleaños, mi niña hermosaaaaaaaa&#10;&#10;hoy es un día muy especial porque comienzas una nueva etapa ya que cumples 18 años y oficialmente ya eres mayor de edad... aunque ahora me vas ganando por unos meses ajjaja pero te amo mucho adulta ❤️&#10;&#10;Quiero aprovechar este día para agradecerte, darte las gracias por cada momento bonito que hemos compartido, por cada risa, cada conversación, cada llamada, cada abrazo y por todos esos pequeños instantes que, sin darte cuenta, se convirtieron en algunos de mis recuerdos favoritos, eres la persona más importante para mí y siempre voy a valorar todo lo que hemos vivido.&#10;&#10;Espero que podamos formar parte del 83% de nuestra vida juntos que aún queda por escribir, me emociona pensar en todos los momentos que todavía faltan, en las experiencias que aún no conocemos y en los recuerdos que todavía no existen, pero que ojalá podamos construir juntos.&#10;&#10;También quiero que sepas que me gustaría seguir siendo parte de tu vida quiero seguir compartiendo momentos contigo, verte cumplir tus metas, celebrar tus logros, apoyarte cuando lo necesites y hacer que cada vez haya más recuerdos bonitos que guardar sé que la vida no siempre es perfecta y que todos cometemos errores, pero también sé que las cosas bonitas valen la pena cuando ambos decidimos cuidarlas.&#10;&#10;Tengo muchas ganas por todo lo que viene ya que quiero que nos vaya muy bien, que cumplamos nuestros sueños, que nos riamos de cosas sin sentido, que conozcamos lugares nuevos y que, con el tiempo, podamos mirar atrás y sonreír al recordar todo el camino que recorrimos.&#10;&#10;En este cumpleaños deseo que seas muy feliz, que nunca te falten motivos para sonreír, que alcances cada una de las metas que te propongas y que esta nueva etapa esté llena de personas que te quieran tan bonito como mereces, pero obviamente nadie te va a querer más que yo eh.&#10;&#10;Gracias por existir, gracias por todos los momentos que me has regalado y gracias por permitirme seguir compartiendo parte de mi vida contigo.&#10;&#10;Feliz cumpleaños, mi niña espero que este sea solo el comienzo de un año lleno de cosas increíbles para ti."></p>
+        <span class="cursor-type">|</span>
+    </div>
+</section>
+
+      <!-- Sección: Razones -->
+<section class="reasons-section reveal">
+    <h2 class="section-title">Cosas que amo de ti</h2>
+    <div class="cards-grid">
+        
+        <div class="reason-card">
+            <p>Tu forma de ver el mundo.</p>
+        </div>
+        <div class="reason-card">
+            <p>La manera en que me haces reír.</p>
+        </div>
+        <div class="reason-card">
+            <p>Tu paciencia y cariño.</p>
+        </div>
+        <div class="reason-card">
+            <p>Esa mirada tuya.</p>
+        </div>
+        <div class="reason-card">
+            <p>Cómo haces que lo ordinario sea extraordinario.</p>
+        </div>
+        <div class="reason-card">
+            <p>El simple hecho de que existas.</p>
+        </div>
+        <div class="reason-card">
+            <p>Tus ocurrencias y los momentos espontáneos.</p>
+        </div>
+        <div class="reason-card">
+            <p>Lo mucho que me apoyas en todo.</p>
+        </div>
+        <div class="reason-card">
+            <p>Tu risa, que vuelve cualquier mal día en un buen dia.</p>
+        </div>
+        <div class="reason-card">
+            <p>La paz que siento cuando estoy contigo.</p>
+        </div>
+        <div class="reason-card">
+            <p>Los detalles tan bonitos que tienes.</p>
+        </div>
+        <div class="reason-card">
+            <p>Cómo brillan tus ojos cuando te emocionas.</p>
+        </div>
+        <div class="reason-card">
+            <p>Las pláticas infinitas que tenemos de todo y de nada.</p>
+        </div>
+        <div class="reason-card">
+            <p>Tu nobleza y el gran corazón que tienes.</p>
+        </div>
+        <div class="reason-card">
+            <p>Lo bien que se siente tomar tu mano.</p>
+        </div>
+        <div class="reason-card">
+            <p>Cómo confías en mí y yo en ti.</p>
+        </div>
+        <div class="reason-card">
+            <p>Todas las memorias que ya hemos construido.</p>
+        </div>
+        <div class="reason-card">
+            <p>Lo linda que te ves cuando te concentras.</p>
+        </div>
+        <div class="reason-card">
+            <p>Que contigo puedo ser 100% yo mismo.</p>
+        </div>
+        <div class="reason-card">
+            <p>Simplemente... eres tú, y te amo por completo.</p>
+        </div>
+
+    </div>
+</section>
+
+        <!-- Sección: Botón Sorpresa -->
+        <section class="surprise-section reveal">
+            <button id="surprise-btn">No lo presiones...</button>
+            <div id="surprise-msg" class="hidden-msg">Me debes un beso eh jajjaja</div>
+        </section>
+
+        <!-- Final -->
+        <footer class="footer-section reveal">
+            <h2>Gracias por llegar hasta aquí amor</h2>
+            <p>Este es solo un detalle de todos los que mereces guapa.</p>
+            <div class="animated-heart">❤️</div>
+        </footer>
+
+        <!-- Botón para volver arriba -->
+        <button id="back-to-top">↑</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
